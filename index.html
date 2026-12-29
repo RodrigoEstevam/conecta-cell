@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Conecta Cell | Assistência Técnica</title>
+
+   <meta name="description" content="Assistência técnica especializada em celulares.">
+
+    <!-- Configuração do PWA -->
+    <link rel="manifest" href="./manifest.json">
+
+    <meta name="theme-color" content="#0f172a">
+
+    <!-- Arquivo CSS -->
+    <link rel="stylesheet" href="css/estilo.css">
+
+    <!-- Arquivo JavaScript -->
+    <script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <div class="container cabecalho">
+
+            <a href="#inicio" class="logo">
+                <span>Conecta</span> Cell
+            </a>
+
+            <button class="botao-menu"
+                    id="botaoMenu"
+                    aria-label="Abrir menu"
+                    aria-expanded="false"
+                    aria-controls="menuNavegacao">
+                ☰
+            </button>
+
+            <nav id="menuNavegacao">
+                <a href="#inicio">Início</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#orcamento">Orçamento</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- APRESENTAÇÃO -->
+    <main>
+
+        <section id="inicio" class="banner">
+
+            <div class="container banner-conteudo">
+                <div>
+                    <p class="destaque">
+                        ASSISTÊNCIA TÉCNICA ESPECIALIZADA
+                    </p>
+
+                    <h1>
+                        Seu celular em boas mãos!
+                    </h1>
+
+                    <p>
+                        Cuidamos do seu aparelho com qualidade,
+                        transparência e atendimento especializado.
+                    </p>
+
+                    <a href="#orcamento" class="botao">
+                        Solicitar orçamento
+                    </a>
+                </div>
+
+                <div class="banner-imagem">
+                    <img src="imagens/banner.jpg"
+                         alt="Técnico realizando manutenção em celular">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVIÇOS -->
+        <section id="servicos" class="secao">
+
+            <div class="container">
+
+                <h2>Nossos serviços</h2>
+
+                <p class="subtitulo">
+                    Soluções para cuidar do seu smartphone.
+                </p>
+
+                <div class="grade-servicos">
+                    <article class="cartao-servico">
+
+                        <img src="imagens/tela.jpg"
+                             alt="Troca de tela de celular">
+
+                        <h3>Troca de tela</h3>
+
+                        <p>
+                            Substituição de telas danificadas
+                            ou com problemas de funcionamento.
+                        </p>
+                    </article>
+
+
+                    <article class="cartao-servico">
+                        <img src="imagens/bateria.jpg"
+                             alt="Bateria de smartphone">
+
+                        <h3>Troca de bateria</h3>
+
+                        <p>
+                            Solução para baterias que descarregam
+                            rapidamente ou não carregam.
+                        </p>
+                    </article>
+
+
+                    <article class="cartao-servico">
+                        <img src="imagens/conector.jpg"
+                             alt="Conector de carga de celular">
+
+                        <h3>Conector de carga</h3>
+
+                        <p>
+                            Reparos em aparelhos com dificuldades
+                            para carregar.
+                        </p>
+                    </article>
+
+
+                    <article class="cartao-servico">
+                        <img src="imagens/software.jpg"
+                             alt="Manutenção de software">
+
+                        <h3>Manutenção de software</h3>
+
+                        <p>
+                            Atualizações, configurações e
+                            correções de problemas no sistema.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE A EMPRESA -->
+        <section id="sobre" class="secao sobre">
+
+            <div class="container sobre-conteudo">
+
+                <div>
+                    <h2>Sobre a Conecta Cell</h2>
+                    <p>
+                        A Conecta Cell nasceu com o objetivo de
+                        oferecer serviços de manutenção de
+                        celulares com qualidade, responsabilidade
+                        e transparência.
+                    </p>
+
+                    <p>
+                        Nossa equipe trabalha para proporcionar
+                        soluções eficientes, utilizando
+                        conhecimento técnico e atendimento
+                        personalizado.
+                    </p>
+
+                    <p>
+                        Nosso compromisso é ajudar você a manter
+                        seu aparelho funcionando por mais tempo.
+                    </p>
+                </div>
+
+                <img src="imagens/equipe.jpg"
+                     alt="Equipe da Conecta Cell">
+
+            </div>
+
+        </section>
+
+
+        <!-- DIFERENCIAIS -->
+        <section class="secao">
+
+            <div class="container">
+                <h2>Por que escolher a Conecta Cell?</h2>
+
+                <div class="grade-diferenciais">
+
+                    <div class="diferencial">
+                        <span>✓</span>
+                        <h3>Qualidade</h3>
+                        <p>
+                            Atenção aos detalhes em cada serviço.
+                        </p>
+                    </div>
+
+
+                    <div class="diferencial">
+                        <span>✓</span>
+                        <h3>Transparência</h3>
+                        <p>
+                            Informações claras durante o atendimento.
+                        </p>
+                    </div>
+
+
+                    <div class="diferencial">
+                        <span>✓</span>
+                        <h3>Agilidade</h3>
+                        <p>
+                            Compromisso com soluções eficientes.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SIMULADOR DE ORÇAMENTO -->
+        <section id="orcamento" class="secao orcamento">
+
+            <div class="container">
+                <h2>Simule seu orçamento</h2>
+
+                <p class="subtitulo">
+                    Escolha as opções abaixo e veja uma
+                    estimativa de valor.
+                </p>
+
+                <div class="formulario-orcamento">
+
+                    <label for="marca">
+                        Marca do aparelho:
+                    </label>
+
+                    <select id="marca">
+                        <option value="samsung">Samsung</option>
+                        <option value="motorola">Motorola</option>
+                        <option value="apple">Apple</option>
+                        <option value="xiaomi">Xiaomi</option>
+                    </select>
+
+
+                    <label for="servico">
+                        Serviço desejado:
+                    </label>
+
+                    <select id="servico">
+                        <option value="tela">Troca de tela</option>
+                        <option value="bateria">Troca de bateria</option>
+                        <option value="conector">Conector de carga</option>
+                        <option value="software">Manutenção de software</option>
+                    </select>
+
+
+                    <label for="estado">
+                        Estado do aparelho:
+                    </label>
+
+                    <select id="estado">
+                        <option value="funcionando">
+                            Funcionando parcialmente
+                        </option>
+
+                        <option value="parcial">
+                            Apresenta vários problemas
+                        </option>
+
+                        <option value="desligado">
+                            Não liga
+                        </option>
+                    </select>
+
+
+                    <button id="calcular" class="botao" type="button">
+                        Calcular orçamento
+                    </button>
+
+
+                    <div id="resultado" class="resultado">
+                        Selecione as opções para calcular.
+                    </div>
+
+                </div>
+
+                <p class="aviso">
+                    Os valores apresentados são estimativas
+                    fictícias para fins demonstrativos.
+                    O orçamento definitivo depende de avaliação
+                    técnica.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTATO -->
+        <section id="contato" class="secao">
+
+            <div class="container">
+                <h2>Entre em contato</h2>
+
+                <div class="contato-conteudo">
+
+                    <div>
+                        <h3>Conecta Cell</h3>
+                        <p>
+                            Rua Exemplo, 100 - Centro
+                        </p>
+
+                        <p>
+                            Mauá - SP
+                        </p>
+
+                        <p>
+                            WhatsApp: (11) 99999-9999
+                        </p>
+
+                        <p id="horario" class="status">
+                            Verificando horário...
+                        </p>
+
+                        <a href="https://wa.me/5511999999999"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="botao">
+
+                            Falar pelo WhatsApp
+                        </a>
+
+                    </div>
+
+
+                    <div class="mapa">
+                        <iframe src="https://maps.google.com/maps?q=Centro%20de%20Maua%20SP&t=&z=14&ie=UTF8&iwloc=&output=embed"                       title="Localização da Conecta Cell" loading="lazy">
+                   </iframe>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <div class="container">
+            <p>
+                © 2026 Conecta Cell - Todos os direitos reservados.
+            </p>
+
+            <p>
+                Projeto desenvolvido para fins educacionais.
+            </p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
